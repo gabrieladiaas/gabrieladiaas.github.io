@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriela UGC Portfólio</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a creator's media kit, warm and confident, never loud
+   IDEA a phone screen and a contact sheet of shoots, like the UGC work itself
+   PICTURE the ZOSS reel playing in a phone frame, with the shoot's photos around it
+   COLOUR black hero like the sunglasses, butter yellow #fff4c9 as her signature, white; wood #c98d55 as a small accent
+   TYPE Inter Tight 800 tight-tracked + light weight (her post style), Inter for text
+   LAYOUT laptop: name and pitch left, phone right, photos tucked behind; phone: name, phone, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111111);--ink:light-dark(#141414,#f4f1ea);--soft:light-dark(#5c5852,#b9b3a8);--card:light-dark(#f6f3ec,#1b1a18);--line:light-dark(#e6e1d6,#2b2925);--butter:#fff4c9;--wood:#c98d55;--black:#0c0c0c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.045em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px);font-weight:800}
+h3{font-size:22px;font-weight:600;letter-spacing:-.03em}
+.lead{font-size:17px;color:var(--soft);max-width:60ch}
+
+/* hero */
+.hero{background:var(--black);color:#f6f2e8;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
+.handle{font-weight:500;color:var(--butter);font-size:16px;margin:0 0 14px}
+.hero h1{font-size:clamp(56px,9vw,118px);font-weight:800;color:var(--butter)}
+.hero h1 span{display:block;font-weight:300;color:#fff;font-size:.42em;letter-spacing:-.04em;margin-top:10px}
+.hero p.pitch{font-size:clamp(17px,1.6vw,19px);color:#d9d3c6;max-width:34ch;margin:22px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--butter)}
+.btn.main{background:var(--butter);color:#141414}
+.btn.ghost{color:var(--butter)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.stage{position:relative;height:clamp(520px,58vw,660px)}
+.phone{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(300px,62%);aspect-ratio:9/19;background:#000;border-radius:44px;padding:10px;box-shadow:0 0 0 2px #2c2c2c,0 30px 60px rgba(0,0,0,.5);z-index:2}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:35px;background:#222}
+.phone::before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:20px;background:#000;z-index:3}
+.snap{position:absolute;width:38%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:5px solid #f6f2e8;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.snap.a{left:0;top:10%;transform:rotate(-7deg)}
+.snap.b{right:0;bottom:8%;transform:rotate(6deg)}
+.spark{position:absolute;fill:var(--butter);z-index:3}
+.unmute{position:absolute;z-index:4;left:50%;bottom:4%;transform:translateX(-50%);min-height:44px;padding:0 18px;border-radius:999px;border:0;background:rgba(255,244,201,.95);color:#141414;font:600 14px Inter,sans-serif;cursor:pointer}
+
+/* metrics */
+.metrics{background:var(--butter);color:#141414}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px;align-items:end}
+.m b{display:block;font-family:"Inter Tight",sans-serif;font-weight:800;font-size:clamp(40px,5.5vw,64px);letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.m span{display:block;margin-top:6px;font-size:16px}
+.prints{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:22px;align-items:start}
+.prints img{width:100%;border-radius:16px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.mnote{margin:18px 0 0;font-size:14px;color:#5c5852}
+.brandrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:26px}
+.brandrow div{background:#fff;border-radius:16px;padding:14px 16px}
+.brandrow b{display:block;font-family:"Inter Tight",sans-serif;font-size:20px;letter-spacing:-.03em}
+.brandrow span{font-size:14px;color:#5c5852}
+
+/* featured */
+.feat .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.tag{display:inline-block;background:var(--butter);color:#141414;font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:26px 0 0}
+.fact{background:var(--card);border-radius:16px;padding:14px 16px}
+.fact b{display:block;font-family:"Inter Tight",sans-serif;font-size:26px;letter-spacing:-.04em;line-height:1.1}
+.fact span{font-size:14px;color:var(--soft)}
+.beats{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.beats li{display:grid;grid-template-columns:5.5em minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.beats .t{font-variant-numeric:tabular-nums;color:var(--wood);font-weight:600;white-space:nowrap}
+.beats .s{font-weight:600;font-family:"Inter Tight",sans-serif;font-size:18px;letter-spacing:-.02em}
+.beats .d{display:block;font-weight:400;font-family:Inter,sans-serif;font-size:15px;color:var(--soft);letter-spacing:0}
+.beats .bar{width:clamp(40px,12vw,120px);height:8px;border-radius:8px;background:var(--line);overflow:hidden}
+.beats .bar i{display:block;height:100%;background:var(--wood)}
+
+/* works grid: add a new object to the works array in the script for each new video */
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px;margin-top:26px}
+.work{margin:0}
+.work video,.work .slot{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#000}
+.work .slot{display:grid;place-items:center;text-align:center;padding:20px;background:transparent;border:2px dashed var(--line);color:var(--soft);font-size:15px}
+.work .slot b{display:block;font-family:"Inter Tight",sans-serif;font-size:20px;letter-spacing:-.03em;color:var(--ink)}
+.work figcaption{margin-top:10px}
+.work figcaption b{font-family:"Inter Tight",sans-serif;font-size:18px;letter-spacing:-.02em}
+.work figcaption span{display:block;font-size:14px;color:var(--soft)}
+
+/* gallery */
+.gal{background:var(--card)}
+.galhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.arrows button:focus-visible{outline:3px solid var(--wood);outline-offset:2px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.strip figure{flex:none;width:clamp(200px,24vw,260px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px}
+.strip figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.svc div{border:1px solid var(--line);border-radius:20px;padding:22px}
+.svc p{margin:8px 0 0;color:var(--soft);font-size:15px}
+.svc svg{width:34px;height:34px;margin-bottom:14px}
+.niches{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.niches span{border-radius:999px;padding:8px 16px;background:var(--card);font-weight:500;font-size:15px}
+
+/* process */
+.proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:30px;border-top:2px solid var(--ink)}
+.proc div{padding:18px 18px 0 0}
+.proc b{font-family:"Inter Tight",sans-serif;font-size:20px;letter-spacing:-.03em}
+.proc p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+
+/* contact */
+.contact{background:var(--black);color:#f6f2e8}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+.contact h2{color:var(--butter);font-size:clamp(36px,5.4vw,64px)}
+.contact p{color:#d9d3c6;max-width:46ch}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.mail a{font-family:"Inter Tight",sans-serif;font-size:clamp(20px,2.6vw,28px);letter-spacing:-.03em;color:#fff;overflow-wrap:anywhere}
+.mail button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #5a554c;background:transparent;color:#f6f2e8;font:500 14px Inter,sans-serif;cursor:pointer}
+.mail button:focus-visible{outline:3px solid var(--butter);outline-offset:2px}
+.contact .who{justify-self:end;display:flex;gap:14px;align-items:center}
+.contact .who img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:50% 25%;border:4px solid var(--butter)}
+foot,footer{display:block;background:var(--black);color:#8f897d;font-size:14px;padding:18px max(5vw,16px) 28px;border-top:1px solid #222}
+
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}.proc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+@media(max-width:760px){.hero .wrap,.feat .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}.stage{height:560px}.contact .who{justify-self:start}}
+@media(max-width:600px){.stage{height:520px}.snap{width:34%}.beats li{grid-template-columns:4.6em minmax(0,1fr)}.beats .bar{display:none}}
+@media(prefers-reduced-motion:no-preference){.phone{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translate(-50%,calc(-50% - 8px))}}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <p class="handle">@gabrieladiaas</p>
+      <h1>Gabriela Dias<span>criadora de conteúdo UGC · creator oficial ZOSS</span></h1>
+      <p class="pitch">Vídeos naturais de produto, do unboxing ao teste e ao resultado, com roteiro, gravação e edição feitos por mim e prontos para TikTok, Reels e anúncios.</p>
+      <div class="btns">
+        <a class="btn main" href="#contato">Quero um vídeo</a>
+        <a class="btn ghost" href="#trabalho">Ver trabalho</a>
+      </div>
+    </div>
+    <div class="stage" aria-label="Vídeo UGC dos óculos ZOSS em um celular, com fotos da produção">
+      <img class="snap a" src="media/prod2.jpg" alt="Case preto da ZOSS com o logo gravado">
+      <img class="snap b" src="media/perfil.jpg" alt="Gabriela Dias" style="width:46%;object-position:45% 15%">
+      <div class="phone"><video id="v" src="media/zoss.mp4" poster="media/capa.jpg" autoplay muted loop playsinline></video></div>
+      <svg class="spark" style="left:12%;bottom:12%;width:30px;height:30px" viewBox="0 0 20 20"><path d="M10 0 12 8 20 10 12 12 10 20 8 12 0 10 8 8z"/></svg>
+      <svg class="spark" style="right:10%;top:8%;width:22px;height:22px" viewBox="0 0 20 20"><path d="M10 0 12 8 20 10 12 12 10 20 8 12 0 10 8 8z"/></svg>
+    </div>
+  </div>
+</header>
+
+<section class="band metrics" aria-label="Métricas do Instagram">
+  <div class="wrap">
+    <div class="mgrid">
+      <div class="m"><b>568 mil</b><span>visualizações em 60 dias</span></div>
+      <div class="m"><b>4.902</b><span>seguidores em dezembro de 2026</span></div>
+      <div class="m"><b>71%</b><span>das visualizações vêm de quem ainda não me segue</span></div>
+    </div>
+    <p class="mnote">Instagram @gabrieladiaas, dados de 30/09 a 28/11/2026. A porcentagem de não seguidores é de outubro. Prints do painel abaixo.</p>
+    <div class="brandrow" aria-label="Marcas e campanhas">
+      <div><b>ZOSS</b><span>Creator oficial, com cupom e link próprios</span></div>
+      <div><b>L'Oréal Paris · Elseve</b><span>Campanha Óleo Extraordinário no TikTok (dez/2026)</span></div>
+      <div><b>Pink Cheeks</b><span>Programa PNK Team</span></div>
+      <div><b>Lizzante</b><span>Vídeo UGC do Tônico S.O.S Crescimento</span></div>
+      <div><b>Principia · Amend · L'Escent</b><span>Vídeos UGC autorais</span></div>
+    </div>
+    <div class="prints">
+      <img src="media/print_sumario.jpg" alt="Print do painel do Instagram: 567.957 visualizações e 3.396 seguidores em 60 dias">
+      <img src="media/print_grafico.jpg" alt="Print do Instagram: gráfico de visualizações do mês passado chegando a quase 400 mil">
+      <img src="media/print_outubro.jpg" alt="Print do resumo de outubro: 380 mil visualizações, 71% de não seguidores, 2,8 mil seguidores">
+    </div>
+  </div>
+</section>
+
+<section class="band feat" id="trabalho">
+  <div class="wrap">
+    <div>
+      <span class="tag">Projeto autoral · hoje sou creator oficial da marca</span>
+      <h2>Óculos ZOSS: unboxing com começo, meio e fim</h2>
+      <p class="lead">Um vídeo curto que vende pelo detalhe: o case, a armação, o dourado na haste e o resultado no rosto. Sem narração e com texto na tela, para quem assiste sem som.</p>
+      <div class="facts">
+        <div class="fact"><b>26s</b><span>vídeo vertical 9:16</span></div>
+        <div class="fact"><b>11</b><span>cenas editadas</span></div>
+        <div class="fact"><b>+ capa</b><span>e fotos do produto</span></div>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:14px">Como a história foi montada</h3>
+      <ol class="beats" id="beats"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Trabalhos</h2>
+    <div class="works" id="works"></div>
+  </div>
+</section>
+
+<section class="band gal">
+  <div class="wrap">
+    <div class="galhead">
+      <div>
+        <h2>Fotos da mesma produção</h2>
+        <p class="lead" style="margin:10px 0 0">Produto em close e lifestyle, em luz natural.</p>
+      </div>
+      <div class="arrows"><button id="prev" aria-label="Foto anterior">←</button><button id="next" aria-label="Próxima foto">→</button></div>
+    </div>
+    <div class="strip" id="strip"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>O que eu entrego</h2>
+    <div class="svc">
+      <div>
+        <svg viewBox="0 0 34 34" fill="none" stroke="var(--wood)" stroke-width="2"><rect x="9" y="2" width="16" height="30" rx="4"/><path d="M15 13l6 4-6 4z" fill="var(--wood)"/></svg>
+        <h3>Vídeo UGC</h3>
+        <p>Unboxing, review, “arrume-se comigo” e antes e depois. Com texto na tela ou narração em off.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 34 34" fill="none" stroke="var(--wood)" stroke-width="2"><rect x="3" y="8" width="28" height="20" rx="4"/><circle cx="17" cy="18" r="6"/><path d="M11 8l2-4h8l2 4"/></svg>
+        <h3>Fotos de produto</h3>
+        <p>Close de detalhes, produto em uso e fotos para capa, feed e anúncio.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 34 34" fill="none" stroke="var(--wood)" stroke-width="2"><path d="M7 4h14l6 6v20H7z"/><path d="M12 16h10M12 21h10M12 26h6"/></svg>
+        <h3>Roteiro e edição</h3>
+        <p>Gancho nos primeiros segundos, ritmo de corte e chamada no final. Direitos de uso para orgânico ou anúncio combinados na proposta.</p>
+      </div>
+    </div>
+    <div class="niches" aria-label="Nichos">
+      <span>Skincare e beleza</span><span>Cabelo</span><span>Perfumes</span><span>Acessórios e moda</span><span>Casa e achadinhos</span><span>Livros e leitura</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Como trabalhamos</h2>
+    <div class="proc">
+      <div><b>Briefing</b><p>Você me conta o produto, o público e o objetivo.</p></div>
+      <div><b>Roteiro</b><p>Envio a ideia e o texto das cenas para aprovação.</p></div>
+      <div><b>Gravação</b><p>Produção em casa, com luz natural e jeito de conteúdo real.</p></div>
+      <div><b>Entrega</b><p>Vídeo editado, capa e fotos no formato combinado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Vamos criar para a sua marca?</h2>
+      <p>Me manda um e-mail ou uma mensagem com o produto e o que você precisa. Respondo com proposta e prazo.</p>
+      <div class="mail">
+        <a href="mailto:gabrieladiaas@hotmail.com">gabrieladiaas@hotmail.com</a>
+        <button id="copy" type="button">Copiar e-mail</button>
+      </div>
+      <div class="btns" style="margin-top:18px">
+        <a class="btn main" href="https://www.instagram.com/gabrieladiaas/">Instagram @gabrieladiaas</a>
+        <a class="btn ghost" href="https://www.tiktok.com/@porgabidias">TikTok @porgabidias</a>
+      </div>
+    </div>
+    <div class="who"><img src="media/perfil.jpg" alt="Gabriela Dias" style="width:180px;height:180px;object-position:40% 18%"></div>
+  </div>
+</section>
+<footer>Gabriela, criadora de conteúdo UGC. Instagram @gabrieladiaas, TikTok @porgabidias, gabrieladiaas@hotmail.com</footer>
+
+<script>
+{
+  const beats=[
+    ["0–3s","Gancho","os óculos passam na frente da câmera",11],
+    ["3–7s","Unboxing","o case e o logo gravado em close",17],
+    ["7–12s","Revelação","os óculos saem do case",19],
+    ["12–20s","Detalhes","armação, dourado na haste e lente",33],
+    ["20–23s","Resultado","três fotos com os óculos no rosto",17],
+    ["23–26s","Fechamento","desfecho com humor que puxa comentário",12]
+  ];
+  document.getElementById('beats').innerHTML=beats.map(b=>`<li><span class="t">${b[0]}</span><span class="s">${b[1]}<span class="d">${b[2]}</span></span><span class="bar"><i style="width:${b[3]*3}%"></i></span></li>`).join('');
+  // Para incluir um vídeo novo: copie a linha da ZOSS e troque marca, descrição, arquivo e capa
+  const works=[
+    {brand:"Elseve · campanha",desc:"Óleo Extraordinário (L'Oréal Paris) · campanha no TikTok · 17s",video:"media/elseve.mp4",poster:"media/elseve.jpg"},
+    {brand:"Lizzante",desc:"Tônico S.O.S Crescimento · aplicação e detalhes · 15s",video:"media/lizzante.mp4",poster:"media/lizzante.jpg"},
+    {brand:"L'Escent",desc:"Perfume nº 2 Delicate Londres · review com narração · 30s",video:"media/lescent.mp4",poster:"media/lescent.jpg",sound:true},
+    {brand:"Amend · espontâneo",desc:"Leave-in Seca Sem Frizz · conteúdo espontâneo · 28s",video:"media/amend.mp4",poster:"media/amend.jpg"},
+    {brand:"Principia",desc:"Creme para área dos olhos · teste com narração e legendas · 40s",video:"media/principia.mp4",poster:"media/principia.jpg",sound:true},
+    {brand:"ZOSS",desc:"Óculos de sol · unboxing e detalhes · 26s",video:"media/zoss.mp4",poster:"media/capa.jpg"}
+  ];
+  document.getElementById('works').innerHTML=works.map(w=>`<figure class="work"><video src="${w.video}" poster="${w.poster}" controls ${w.sound?'':'muted'} playsinline preload="none"></video><figcaption><b>${w.brand}</b><span>${w.desc}</span></figcaption></figure>`).join('');
+  const photos=[["sel1","Resultado no rosto"],["prod1","Produto no case"],["sel2","Lifestyle"],["prod2","Detalhe do case"],["sel3","Perfil e haste"],["capa","Capa do reel"]];
+  const strip=document.getElementById('strip');
+  strip.innerHTML=photos.map(p=>`<figure><img src="media/${p[0]}.jpg" alt="${p[1]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`).join('');
+  const step=d=>{const f=strip.querySelector('figure');strip.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
+  document.getElementById('prev').addEventListener('click',()=>step(-1));
+  document.getElementById('next').addEventListener('click',()=>step(1));
+  strip.tabIndex=0;
+  strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+  const cp=document.getElementById('copy');
+  cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('gabrieladiaas@hotmail.com');cp.textContent='Copiado'}catch(e){cp.textContent='Selecione o e-mail ao lado'}});
+  const v=document.getElementById('v');
+  if(v){const p=v.play();if(p&&p.catch)p.catch(()=>{});}
+}
+</script>
+</body>
+</html>
